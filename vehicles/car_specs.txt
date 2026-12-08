@@ -1,0 +1,2 @@
+Vehicle specifications for the assembly exercise.
+Model: training-car
