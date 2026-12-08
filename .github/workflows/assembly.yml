@@ -7,18 +7,18 @@ on:
       - '.github/workflows/**'
       - 'vehicles/**'
   workflow_dispatch:
-      inputs:
-      environment:
-        description: 'Deployment environment'
-        type: choice
-        options:
-          - staging
-          - production
-        default: staging
-      vehicle:
-        description: 'Vehicle to deploy'
-        type: string
-        default: all
+    inputs:
+    environment:
+      description: 'Deployment environment'
+      type: choice
+      options:
+        - staging
+        - production
+      default: staging
+    vehicle:
+      description: 'Vehicle to deploy'
+      type: string
+      default: all
 
 
 jobs:
