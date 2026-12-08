@@ -28,10 +28,12 @@ jobs:
       - name: Write summary header
         run: |
           echo "## Vehicle Assembly Pipeline" >> $GITHUB_STEP_SUMMARY
-          echo "Assembly started at $(date -u)" >> $GITHUB_STEP_SUMMARY
-
+          echo "Assembly started at $(date -u)" >> $GITHUB_STEP_SUMMAR
       - name: Print start message
         run: echo "Starting assembly of the vehicles"
+      - name: Manual deployment info
+          if: github.event_name == 'workflow_dispatch'
+        run: echo "Manual run: deploying ${{ inputs.vehicle }} to ${{ inputs.environment }}"
 
   build_car:
     needs: start
